@@ -1,0 +1,9 @@
+employee_id,employee_name,department,total_present_days,total_absent_days
+E001,Ravi,IT,1,1
+E002,Anita,HR,2,0
+E003,Kiran,Finance,2,0
+E004,Meena,IT,0,2
+E005,Arjun,HR,1,0
+E006,Sneha,Finance,1,0
+E007,Vikram,IT,2,0
+E008,Pooja,HR,0,1
