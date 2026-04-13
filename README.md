@@ -27,6 +27,8 @@ Python application to process employee attendance records and calculate payroll 
 
 - Python 3.8+
 - `pytest` for running tests
+- pip install streamlit
+
 
 Install pytest (if needed):
 
@@ -60,6 +62,11 @@ Included tests:
 - `test_attendance_count`
 - `test_salary_deduction`
 - `test_final_salary_calculation`
+
+## Run dashboard
+```bash
+streamlit run streamlit_app.py
+```
 
 ## Output Format
 
